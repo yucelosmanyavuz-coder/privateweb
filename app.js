@@ -1,37 +1,34 @@
 
-// Şifre gösterme / gizleme
-const passwordInput = document.getElementById("password");
-const togglePassword = document.getElementById("togglePassword");
+// ŞİFRE VE MESAJ AYARLARI
+const correctPassword = "27062026";
 
-togglePassword.addEventListener("click", function () {
+const message = `Buraya göstermek istediğin mesajı yaz.`;
 
-    if (passwordInput.type === "password") {
-        passwordInput.type = "text";
-        togglePassword.textContent = "Gizle";
-    } else {
-        passwordInput.type = "password";
-        togglePassword.textContent = "Göster";
-    }
-
-});
-
-
-// Giriş formu
+// HTML elemanları
 const loginForm = document.getElementById("loginForm");
+const passwordInput = document.getElementById("password");
 const errorMessage = document.getElementById("errorMessage");
 
-loginForm.addEventListener("submit", function (event) {
+const loginSection = document.getElementById("loginSection");
+const messageSection = document.getElementById("messageSection");
+const privateMessage = document.getElementById("privateMessage");
 
+// Şifre kontrolü
+loginForm.addEventListener("submit", function (event) {
     event.preventDefault();
 
-    const password = passwordInput.value.trim();
+    const enteredPassword = passwordInput.value;
 
-    if (password === "") {
-        errorMessage.textContent = "Lütfen şifrenizi girin.";
-        return;
+    if (enteredPassword === correctPassword) {
+        errorMessage.textContent = "";
+
+        loginSection.hidden = true;
+        messageSection.hidden = false;
+
+        privateMessage.textContent = message;
+    } else {
+        errorMessage.textContent = "Şifre yanlış. Tekrar dene.";
+        passwordInput.value = "";
+        passwordInput.focus();
     }
-
-    errorMessage.textContent =
-        "Güvenli giriş sistemi henüz yapılandırılmadı.";
-
 });
