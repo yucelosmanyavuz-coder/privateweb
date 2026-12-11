@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+    <title>PrivateWeb | Güvenli Giriş</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="login-container">
+
+        <div class="logo">
+            <div class="logo-icon">P</div>
+            <h1>PrivateWeb</h1>
+        </div>
+
+        <div class="login-card">
+
+            <div class="lock-icon">🔐</div>
+
+            <h2>Hoş Geldiniz</h2>
+
+            <p class="description">
+                Bu alana erişebilmek için
+                kimliğinizi doğrulamanız gerekiyor.
+            </p>
+
+            <form id="loginForm">
+
+                <label for="password">Erişim Şifresi</label>
+
+                <div class="password-box">
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Şifrenizi girin"
+                        required
+                    >
+
+                    <button type="button" id="togglePassword">
+                        Göster
+                    </button>
+                </div>
+
+                <p id="errorMessage" class="error"></p>
+
+                <button type="submit" class="login-button">
+                    Güvenli Giriş
+                </button>
+
+            </form>
+
+            <div class="security-info">
+                <span>🛡️</span>
+                Güvenli erişim sistemi
+            </div>
+
+        </div>
+
+        <footer>
+            PrivateWeb © 2026
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
