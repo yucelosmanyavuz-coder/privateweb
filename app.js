@@ -4,10 +4,8 @@ const correctPassword = "27062026";
 
 // MEKTUP İÇERİĞİ
 const message = `
-Buraya mektubunu yazacaksın.
-
-Söylemek istediğin her şeyi burada paragraflar
-hâlinde anlatabilirsin.
+İlk gün konserde gözlerine baktığım andan beri sana karşı aşktan öte duygular besledim her geçen gün bu duyguların yoğunluğu daha da arttı normalde taviz vermiceğim hareketler bile sende olunca daha da bağladı beni sana ne yaşarsak yaşayalım hiçbir gün artmayı bırakmadı hislerim bana bu dünyada mutluluğun farklı bir seviyesini yaşattın bunun için çok teşekkür ederim bir tek o da değil nefes aldırdığın için yanımda olduğun için beni desteklediğin bana inandığın bana şeffaf ve dürüst olduğun için ve daha sayamadığım onlarca özelliğin için ayrı ayrı çok teşekkür ederim yaptığım hatalar için de çok ama çok özür dilerim bu hayatta senin mutluluğun her daim 1. sıradaydı ben olıyım yada olmıyım bu hep böyle de olucak. yine sana yazmaya doyamadığım anlardan birindeyim ama senin için bu veda mektubunu burda bitiriyorum kendine çok ama çok iyi bak mutluluğunu sağlığını koru ve hayatı doyasıya yaşa 
+            -Seni her zaman çok seven adam 
 `;
 
 // EKRANLAR
