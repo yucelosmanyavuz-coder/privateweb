@@ -4,15 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Özel Mesaj</title>
+    <title>Bir Mektup</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <main class="container">
-        <div id="loginSection">
-            <h1>Özel Mesaj</h1>
-            <p>Mesajı görüntülemek için şifreyi gir.</p>
+
+        <!-- Şifre ekranı -->
+        <section id="loginSection">
+            <h1>Özel Bir Mektup</h1>
+            <p>Devam etmek için şifreyi gir.</p>
 
             <form id="loginForm">
                 <input
@@ -22,17 +24,29 @@
                     autocomplete="off"
                     required
                 >
-
-                <button type="submit">Mesajı Aç</button>
+                <button type="submit">Devam Et</button>
             </form>
 
             <p id="errorMessage"></p>
-        </div>
+        </section>
 
-        <div id="messageSection" hidden>
-            <h1>Senin İçin</h1>
-            <p id="privateMessage"></p>
-        </div>
+        <!-- Karşılama ekranı -->
+        <section id="welcomeSection" hidden>
+            <p class="subtitle">Sana söylemek istediklerim var...</p>
+            <h1>Bir mektup.</h1>
+            <p>
+                Belki bazı şeyleri anlatmak için doğru zamanı
+                bulamadım. Ama içimde kalanları bilmeni istedim.
+            </p>
+            <button id="openLetter">Mektubu Oku</button>
+        </section>
+
+        <!-- Mektup ekranı -->
+        <section id="letterSection" hidden>
+            <h1>Sana...</h1>
+            <div id="privateMessage"></div>
+        </section>
+
     </main>
 
     <script src="app.js"></script>
