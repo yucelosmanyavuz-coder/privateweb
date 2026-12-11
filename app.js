@@ -24,7 +24,7 @@ const openLetterButton = document.getElementById("openLetter");
 const privateMessage = document.getElementById("privateMessage");
 
 // DAKTİLO AYARLARI
-const typingSpeed = 50;
+const typingSpeed = 40;
 let typingTimer = null;
 
 // ŞİFRE KONTROLÜ
