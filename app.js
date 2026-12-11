@@ -1,34 +1,49 @@
 
-// ŞİFRE VE MESAJ AYARLARI
+// ŞİFRE
 const correctPassword = "27062026";
 
-const message = `Buraya göstermek istediğin mesajı yaz.`;
+// MEKTUP İÇERİĞİ
+const message = `
+Buraya mektubunu yazacaksın.
 
-// HTML elemanları
+Söylemek istediğin her şeyi burada paragraflar
+hâlinde anlatabilirsin.
+`;
+
+// EKRANLAR
+const loginSection = document.getElementById("loginSection");
+const welcomeSection = document.getElementById("welcomeSection");
+const letterSection = document.getElementById("letterSection");
+
+// GİRİŞ ALANLARI
 const loginForm = document.getElementById("loginForm");
 const passwordInput = document.getElementById("password");
 const errorMessage = document.getElementById("errorMessage");
 
-const loginSection = document.getElementById("loginSection");
-const messageSection = document.getElementById("messageSection");
+// MEKTUP ALANLARI
+const openLetterButton = document.getElementById("openLetter");
 const privateMessage = document.getElementById("privateMessage");
 
-// Şifre kontrolü
-loginForm.addEventListener("submit", function (event) {
+// ŞİFRE KONTROLÜ
+loginForm.addEventListener("submit", function(event) {
     event.preventDefault();
 
     const enteredPassword = passwordInput.value;
 
     if (enteredPassword === correctPassword) {
-        errorMessage.textContent = "";
-
         loginSection.hidden = true;
-        messageSection.hidden = false;
-
-        privateMessage.textContent = message;
+        welcomeSection.hidden = false;
+        errorMessage.textContent = "";
     } else {
         errorMessage.textContent = "Şifre yanlış. Tekrar dene.";
         passwordInput.value = "";
-        passwordInput.focus();
     }
+});
+
+// MEKTUBU AÇ
+openLetterButton.addEventListener("click", function() {
+    welcomeSection.hidden = true;
+    letterSection.hidden = false;
+
+    privateMessage.textContent = message;
 });
